@@ -1,0 +1,33 @@
+{
+  "name": "polybudget-sim",
+  "version": "0.1.0",
+  "description": "Simulation-first CLI for analyzing public prediction-market traders and backtesting copy strategies on historical data.",
+  "main": "dist/cli/simulate.js",
+  "scripts": {
+    "build": "tsc",
+    "simulate": "node dist/cli/simulate.js",
+    "simulate:batch": "node dist/cli/run-batch.js",
+    "compare": "node dist/cli/compare-results.js",
+    "analyze": "node dist/cli/analyze-trader.js"
+  },
+  "keywords": [
+    "prediction-market",
+    "simulation",
+    "backtesting",
+    "research",
+    "polymarket"
+  ],
+  "author": "",
+  "license": "AGPL-3.0",
+  "dependencies": {
+    "axios": "^1.7.9"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.10",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

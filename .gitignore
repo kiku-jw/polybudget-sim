@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+simulation_results/
+trader_analysis_results/
+trader_data_cache/
